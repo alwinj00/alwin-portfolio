@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/alwin-portfolio/static/css/main.f5d8a531.css",
+    "main.js": "/alwin-portfolio/static/js/main.122e87ea.js",
+    "index.html": "/alwin-portfolio/index.html",
+    "main.f5d8a531.css.map": "/alwin-portfolio/static/css/main.f5d8a531.css.map",
+    "main.122e87ea.js.map": "/alwin-portfolio/static/js/main.122e87ea.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f5d8a531.css",
+    "static/js/main.122e87ea.js"
+  ]
+}
