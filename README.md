@@ -2,6 +2,8 @@
 
 Modern animated React portfolio website.
 
+## 🔗 Live Demo: [https://alwinj00.github.io/alwin-portfolio/](https://alwinj00.github.io/alwin-portfolio/)
+
 ---
 
 ## 🚀 Run Locally in VS Code
@@ -51,7 +53,7 @@ Add these two lines to `package.json`:
 
 **At the top level** (add `"homepage"` field):
 ```json
-"homepage": "https://YOUR_GITHUB_USERNAME.github.io/alwin-portfolio",
+"homepage": "https://alwinj00.github.io/alwin-portfolio",
 ```
 
 **Inside `"scripts"`** (add deploy scripts):
@@ -66,7 +68,7 @@ git init
 git add .
 git commit -m "Initial portfolio commit"
 git branch -M main
-git remote add origin https://github.com/YOUR_GITHUB_USERNAME/alwin-portfolio.git
+git remote add origin https://github.com/alwinj00/alwin-portfolio.git
 git push -u origin main
 ```
 
@@ -82,7 +84,7 @@ npm run deploy
 4. Click **Save**
 
 ⏳ Wait ~2 minutes, then visit:
-**https://YOUR_GITHUB_USERNAME.github.io/alwin-portfolio**
+**https://alwinj00.github.io/alwin-portfolio**
 
 ---
 
